@@ -1,0 +1,17 @@
+.list-item {
+  padding: 5px;
+  border-bottom: 1px solid #eee;
+}
+
+.list-item:hover {
+  background-color: #9c9b9b;
+}
+
+.btn {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+}
